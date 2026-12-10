@@ -1,0 +1,4 @@
+loader reconstruction (merged layout) - module base is 0x400000
+addr0: state=0x00010000
+running: XOR stages -> decompress -> fix-ups -> relocations -> imports
+transferring control to the payload at 0x40C000...
