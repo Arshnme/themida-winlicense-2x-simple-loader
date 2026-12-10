@@ -1,4 +1,4 @@
-# Themida/WinLicense 2.x.x — simple loader for bypassing the license HWID lock and password prompt
+# Themida/WinLicense 2.x.x — simple loader for bypassing the license HWID lock and password prompt with expired license
 
 A freestanding C++ reconstruction of a Themida/WinLicense 2.x.x loader for a
 protected application, extended with a **no-password module** that removes the
