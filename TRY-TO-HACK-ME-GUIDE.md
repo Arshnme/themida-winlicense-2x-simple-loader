@@ -1,4 +1,4 @@
-# Bypassing a Themida/WinLicense-protected app — the license/HWID lock, the password dialog, and the loader that does it (zero to a hundred)
+# Bypassing a Themida/WinLicense-protected app — the license/HWID lock, the password dialog, and the loader that does it (zero to hundred)
 
 **The result first:** one file, `loader-nopass.exe` — run it, and the
 application comes up with its license state active (no activation, no
